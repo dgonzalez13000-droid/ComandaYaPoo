@@ -12,7 +12,7 @@
 }
 
 * { box-sizing: border-box; }
- 
+
 body {
   margin: 0;
   padding: 20px;
@@ -23,7 +23,7 @@ body {
 
 main { max-width: 760px; margin: 0 auto; display: grid; gap: 16px; }
 .top h1 { margin: 0; color: var(--tomate); font-size: 26px; }
-.top p { margin: 10px 0px 0px; color: var(--cafe); font-size: 14px; }
+.top p { margin: 2px 0 0; color: var(--cafe); font-size: 14px; }
 
 .panel {
   background: #fff;
@@ -33,7 +33,6 @@ main { max-width: 760px; margin: 0 auto; display: grid; gap: 16px; }
   display: grid;
   gap: 12px;
 }
-
 .panel h2 { margin: 0; font-size: 16px; }
 
 /* Formularios */
@@ -43,20 +42,17 @@ form {
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   align-items: end;
 }
-
 label { display: grid; gap: 4px; font-size: 12px; font-weight: 700; color: var(--cafe); }
-
 input, select {
   padding: 8px;
   border: 1px solid var(--linea);
   border-radius: 8px;
   font: inherit;
-  font-size: 10px;
+  font-size: 14px;
   background: #fff;
   color: var(--carbon);
   min-width: 0;
 }
-
 button {
   font: inherit;
   font-weight: 700;
@@ -69,7 +65,6 @@ button {
   color: #fff;
   transition: transform .15s, filter .15s;
 }
-
 button:hover { filter: brightness(1.1); }
 button:active { transform: scale(.95); }
 button.suave { background: var(--tomate-claro); color: var(--tomate); }
@@ -107,7 +102,6 @@ form.editando button[type="submit"] { background: var(--verde); }
   padding: 10px;
   transition: transform .2s, box-shadow .2s;
 }
-
 .tarjeta:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(194, 65, 12, .15); }
 .tarjeta .ico { font-size: 28px; text-align: center; display: inline-block; }
 .tarjeta:hover .ico { animation: girar .6s; }
@@ -128,7 +122,6 @@ form.editando button[type="submit"] { background: var(--verde); }
   align-content: start;
   min-height: 90px;
 }
-
 .columna h3 { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--tomate); }
 .columna:nth-child(2) h3::after { content: " 🍳"; display: inline-block; animation: cocinar .8s infinite; }
 .orden {
@@ -150,7 +143,7 @@ form.editando button[type="submit"] { background: var(--verde); }
 .orden .botones button { padding: 5px 8px; font-size: 12px; flex: 1; }
 .ventas { margin: 0; font-weight: 700; text-align: right; }
 .ventas b { color: var(--verde); font-size: 18px; }
- 
+
 /* Animaciones (las clases las pone JavaScript) */
 .entra { animation: entrar .45s cubic-bezier(.2, 1.4, .4, 1); }
 .brilla { animation: brillar .9s; }
@@ -163,7 +156,7 @@ form.editando button[type="submit"] { background: var(--verde); }
 @keyframes sacudir { 25% { transform: translateX(-8px); } 50% { transform: translateX(8px); } 75% { transform: translateX(-4px); } }
 @keyframes girar { 50% { transform: rotate(-15deg) scale(1.2); } }
 @keyframes cocinar { 50% { transform: translateY(-3px) rotate(10deg); } }
- 
+
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
